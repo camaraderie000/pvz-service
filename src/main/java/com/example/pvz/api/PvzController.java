@@ -3,7 +3,7 @@ package com.example.pvz.api;
 import com.example.pvz.domain.PvzDto;
 import com.example.pvz.domain.PvzView;
 import com.example.pvz.repo.PvzQueryRepository;
-import com.example.pvz.security.PvzService;
+import com.example.pvz.service.PvzService;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Max;
 import jakarta.validation.constraints.Min;

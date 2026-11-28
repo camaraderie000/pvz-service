@@ -11,3 +11,11 @@ app:
   jwt:
     secret: ${JWT_SECRET:change-me-change-me-change-me-32bytes!}
     ttl-minutes: 60
+
+management:
+  server.port: 9000
+  endpoints.web:
+    base-path: /
+    exposure.include: prometheus
+    path-mapping.prometheus: metrics
+  metrics.distribution.percentiles-histogram.http.server.requests: true
